@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".sign_up"
+    android:background="#37C3B3">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:layout_width="180dp"
+            android:id="@+id/heres_ur"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:fontFamily="@font/sansitaregular"
+            android:padding="@dimen/_10sdp"
+            android:text="Here's your first step with us!"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_30sdp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="@dimen/_150sdp"
+            android:id="@+id/pc"
+            android:src="@drawable/piclogin"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginHorizontal="@dimen/_15sdp" />
+
+        <LinearLayout
+            android:id="@+id/sign_linear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/heres_ur"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:background="@drawable/signbg"
+            android:elevation="@dimen/_30sdp"
+            android:orientation="vertical"
+            android:paddingVertical="@dimen/_5sdp">
+
+            <EditText
+                android:id="@+id/susername"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="30dp"
+                android:layout_marginTop="10dp"
+                android:drawableStart="@drawable/baseline_perm_identity_24"
+                android:drawablePadding="@dimen/_5sdp"
+                android:fontFamily="@font/sansitaregular"
+                android:hint="Username"
+                android:textColor="@color/colorPrimaryDark"
+                android:textColorHint="@color/colorPrimaryDark"
+                android:textSize="@dimen/_20ssp" />
+
+            <EditText
+                android:id="@+id/semail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="30dp"
+                android:layout_marginTop="10dp"
+                android:drawableStart="@drawable/baseline_mail_outline_24"
+                android:drawablePadding="@dimen/_5sdp"
+                android:fontFamily="@font/sansitaregular"
+                android:hint="Email"
+                android:textColor="@color/colorPrimaryDark"
+                android:textColorHint="@color/colorPrimaryDark"
+                android:textSize="@dimen/_20ssp" />
+
+            <EditText
+                android:id="@+id/smobile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="30dp"
+                android:layout_marginTop="10dp"
+                android:drawableStart="@drawable/baseline_local_phone_24"
+                android:drawablePadding="@dimen/_5sdp"
+                android:fontFamily="@font/sansitaregular"
+                android:inputType="number"
+                android:hint="Mobile"
+                android:textColor="@color/colorPrimaryDark"
+                android:textColorHint="@color/colorPrimaryDark"
+                android:textSize="@dimen/_20ssp" />
+
+            <EditText
+                android:id="@+id/spassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="30dp"
+                android:layout_marginTop="10dp"
+                android:drawableStart="@drawable/baseline_password_24"
+                android:drawablePadding="@dimen/_5sdp"
+                android:fontFamily="@font/sansitaregular"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:textColor="@color/colorPrimaryDark"
+                android:textColorHint="@color/colorPrimaryDark"
+                android:textSize="@dimen/_20ssp" />
+
+            <CheckBox
+                android:id="@+id/scb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="30dp"
+                android:fontFamily="@font/sansitaregular"
+                android:text="Show password"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="20dp"
+                android:layout_gravity="right"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="30dp"
+                android:text="Select Gender"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="30dp"
+                android:fontFamily="@font/sansitaregular"
+                android:layout_marginTop="10dp"/>
+
+            <RadioGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="30dp"
+                android:id="@+id/gendergrp">
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="Male"
+                    android:id="@+id/male"
+                    android:textSize="25dp"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:fontFamily="@font/sansitaregular"/>
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="Female"
+                    android:id="@+id/female"
+                    android:textSize="25dp"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:fontFamily="@font/sansitaregular"/>
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/register_btn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/sign_linear"
+                android:layout_marginHorizontal="@dimen/_50sdp"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:background="@drawable/view_bg"
+                android:fontFamily="@font/sansitaregular"
+                android:text="Register"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_20ssp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:id="@+id/use_other"
+            android:text="------------------   use other method   -----------------"
+            android:textSize="20dp"
+            android:textColor="@color/white"
+            android:layout_below="@id/sign_linear"
+            android:gravity="center"/>
+
+        <ImageView
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="@dimen/_60sdp"
+            android:src="@drawable/alllogo"
+            android:layout_marginBottom="@dimen/_15sdp"
+            android:layout_below="@id/use_other"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center"/>
+    </RelativeLayout>
+</ScrollView>

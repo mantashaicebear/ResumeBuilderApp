@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".chrono">
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="400dp"
+            android:src="@drawable/chronologicaltrend"/>
+    </FrameLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_margin="10dp">
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Let's learn"
+            android:fontFamily="@font/sansitaregular"
+            android:id="@+id/ch1btn"
+            android:background="@drawable/view_bg"
+            android:textColor="@color/white"
+            android:textSize="25dp"
+            android:padding="10dp"
+            android:layout_margin="5dp"
+            android:layout_weight="1"/>
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Sections"
+            android:fontFamily="@font/sansitaregular"
+            android:id="@+id/ch2btn"
+            android:background="@drawable/view_bg"
+            android:textColor="@color/white"
+            android:textSize="25dp"
+            android:padding="10dp"
+            android:layout_margin="5dp"
+            android:layout_weight="1"/>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:visibility="visible"
+                android:id="@+id/ch1">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_marginVertical="10dp"
+                    android:fontFamily="@font/sansitaregular"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:text="A chronological resume is one of the most common resume formats used by job seekers. It's a type of resume where you list your work experience in reverse chronological order, meaning you start with your most recent or current job and work backward through your previous positions."/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_marginVertical="10dp"
+                    android:fontFamily="@font/sansitaregular"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:text="The chronological format is effective for showcasing a strong and consistent work history, especially if you've had steady career progression or relevant experience in your field. It allows employers to quickly see where and when you've worked and how your experience has evolved over time. However, if you have employment gaps or a diverse work history, you might consider using a different format, such as a functional or combination resume."/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:visibility="gone"
+                android:id="@+id/ch2">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_marginVertical="10dp"
+                    android:fontFamily="@font/sansitaregular"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:text="1. Contact Information: Your name, address, phone number, and email address."/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_marginVertical="10dp"
+                    android:fontFamily="@font/sansitaregular"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:text="2. Resume Objective or Summary: A brief statement that highlights your career goals and summarizes your relevant skills and experiences."/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_marginVertical="10dp"
+                    android:fontFamily="@font/sansitaregular"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:text="3. Work Experience: This section lists your work history, starting with your most recent job and going back in time. For each position, you typically include the job title, company name, location, and dates of employment. You should also provide bullet points describing your key responsibilities and achievements in each role."/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_marginVertical="10dp"
+                    android:fontFamily="@font/sansitaregular"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:text="4. Education: Details about your educational background, including the degrees you've earned, the institutions you attended, and any relevant certifications or honors."/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_marginVertical="10dp"
+                    android:fontFamily="@font/sansitaregular"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:text="5. Skills: A list of your relevant skills, both hard (technical skills) and soft (interpersonal skills), that are applicable to the job you're applying for."/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+
+</LinearLayout>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".combinational">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_margin="15dp">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="400dp"
+                android:src="@drawable/combinational"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Let's learn"
+                android:fontFamily="@font/sansitaregular"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="30dp"
+                android:padding="10dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/sansitaregular"
+                android:textColor="@color/colorPrimaryDark"
+                android:text="A combination resume, also known as a hybrid resume, blends elements of both the chronological and functional resume formats. This format is designed to highlight both your relevant skills and experiences, as well as your chronological work history. It's a versatile option that allows you to showcase your qualifications in a way that best suits your background and the requirements of the job you're applying for."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:layout_marginVertical="10dp"
+                        android:fontFamily="@font/sansitaregular"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:text="The combination resume format allows you to showcase both your skills and your work history, making it an effective option if you have a solid employment history with relevant experiences, but also want to highlight specific skills or achievements that may not be evident from your job titles alone. It's particularly useful if you're looking to transition into a new role or industry where your transferable skills are essential. However, it's crucial to ensure that your resume remains focused and concise, so be selective about the experiences and skills you choose to highlight."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sections"
+                        android:fontFamily="@font/sansitaregular"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:textSize="30dp"
+                        android:padding="10dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:layout_marginVertical="10dp"
+                        android:fontFamily="@font/sansitaregular"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:text="1. Contact Information: Your name, address, phone number, and email address."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:layout_marginVertical="10dp"
+                        android:fontFamily="@font/sansitaregular"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:text="2. Resume Objective or Summary: A brief statement that summarizes your career goals and highlights your key qualifications and experiences."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:layout_marginVertical="10dp"
+                        android:fontFamily="@font/sansitaregular"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:text="3. Skills Summary: A section where you list your relevant skills and abilities, grouped into categories such as technical skills, soft skills, and specialized knowledge. You should include specific examples or achievements that demonstrate each skill."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:layout_marginVertical="10dp"
+                        android:fontFamily="@font/sansitaregular"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:text="4. Work Experience: This section includes a condensed version of your work history, listing your most recent and relevant positions. Focus on highlighting specific achievements, projects, or responsibilities that demonstrate your skills and qualifications for the job."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:layout_marginVertical="10dp"
+                        android:fontFamily="@font/sansitaregular"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:text="5. Education: Details about your educational background, including degrees earned, institutions attended, and any relevant certifications or honors."/>
+    </LinearLayout>
+</ScrollView>

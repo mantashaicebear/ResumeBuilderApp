@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".infographic_resume">
+    <androidx.cardview.widget.CardView
+        android:id="@+id/head"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/info">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingLeft="@dimen/_20sdp"
+            android:paddingRight="@dimen/_20sdp">
+            <ImageView
+                android:id="@+id/resume_pic"
+                android:layout_width="@dimen/_100sdp"
+                android:layout_height="@dimen/_100sdp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="@dimen/_15sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_15sdp"
+                android:background="@drawable/resume_pic_bg"
+                android:src="@drawable/profile_pic" />
+            <TextView
+                android:id="@+id/name"
+                android:layout_width="@dimen/_200sdp"
+                android:layout_height="wrap_content"
+                android:layout_toLeftOf="@id/resume_pic"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:fontFamily="@font/ariblo"
+                android:text="Shaikh Afsha Faiyaz"
+                android:textColor="@color/white"
+                android:gravity="left"
+                android:textSize="@dimen/_12ssp" />
+            <TextView
+                android:id="@+id/email"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/_11ssp"
+                android:fontFamily="@font/arial"
+                android:text="skafsha@gmail.com"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_below="@id/name"
+                android:textColor="@color/white"
+                android:layout_toLeftOf="@id/resume_pic"
+                android:layout_alignLeft="@id/name"
+                android:drawableStart="@drawable/mail_resume"
+                android:drawableTint="@color/white"
+                />
+            <TextView
+                android:id="@+id/phno"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/email"
+                android:layout_alignLeft="@id/email"
+                android:layout_toLeftOf="@id/resume_pic"
+                android:textSize="@dimen/_11ssp"
+                android:textColor="@color/white"
+                android:fontFamily="@font/arial"
+                android:text="9819890258"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:drawableStart="@drawable/phno_resume"
+                android:drawableTint="@color/white"
+                />
+            <TextView
+                android:id="@+id/add"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/phno"
+                android:fontFamily="@font/arial"
+                android:text="CITY|STATE|COUNTRY|PINCODE"
+                android:gravity="start"
+                android:textColor="@color/white"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:drawableStart="@drawable/location_resume"
+                android:drawableTint="@color/white"
+                android:layout_toLeftOf="@id/resume_pic"
+                android:layout_alignLeft="@id/email"
+                android:textSize="@dimen/_11ssp" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <RelativeLayout
+        android:padding="@dimen/_10sdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/psl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:fontFamily="@font/ariblo"
+            android:text="@string/ps_label"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+        <View
+            android:id="@+id/sep1"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_below="@id/psl"
+            android:background="@color/info"
+            android:layout_alignLeft="@id/psl"
+            android:layout_alignRight="@id/psl"
+            />
+        <TextView
+            android:id="@+id/psv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/sep1"
+            android:fontFamily="@font/arial"
+            android:text="CITY|STATE|COUNTRY|PINCODE"
+            android:gravity="start"
+            android:layout_alignLeft="@id/psl"
+            android:textSize="@dimen/_10ssp" />
+        <TextView
+            android:id="@+id/cgl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/psv"
+            android:layout_alignLeft="@id/psl"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:fontFamily="@font/ariblo"
+            android:text="Professional Career Goals:"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+        <View
+            android:id="@+id/sep2"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_below="@id/cgl"
+            android:background="@color/info"
+            android:layout_alignLeft="@id/cgl"
+            android:layout_alignRight="@id/cgl"
+            />
+        <TextView
+            android:id="@+id/cgv"
+            android:layout_width="@dimen/_250sdp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/sep2"
+            android:fontFamily="@font/arial"
+            android:text="CITY|STATE|COUNTRY|PINCODE"
+            android:gravity="start"
+            android:layout_alignLeft="@id/cgl"
+            android:textSize="@dimen/_10ssp" />
+        <TextView
+            android:id="@+id/exp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/cgv"
+            android:layout_alignLeft="@id/psl"
+            android:fontFamily="@font/ariblo"
+            android:text="@string/exp_label"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+        <View
+            android:id="@+id/sep3"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_below="@id/exp"
+            android:background="@color/info"
+            android:layout_alignLeft="@id/exp"
+            android:layout_alignRight="@id/exp"
+            />
+        <TextView
+            android:id="@+id/yexp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/sep3"
+            android:fontFamily="@font/arial"
+            android:text="7 years"
+            android:gravity="start"
+            android:layout_alignLeft="@id/psl"
+            android:textSize="@dimen/_10ssp" />
+
+        <TextView
+            android:id="@+id/c1"
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/yexp"
+            android:layout_alignLeft="@id/name"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:fontFamily="@font/ariblo"
+            android:text="Company Name"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+
+        <TextView
+            android:id="@+id/d1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/c1"
+            android:layout_alignLeft="@id/c1"
+            android:fontFamily="@font/arial"
+            android:text="2-2-24 to 2-9-24"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+
+        <TextView
+            android:id="@+id/c2"
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/d1"
+            android:layout_alignLeft="@id/d1"
+            android:fontFamily="@font/ariblo"
+            android:text="Company Name"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+
+        <TextView
+            android:id="@+id/d2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/c2"
+            android:layout_alignLeft="@id/c2"
+            android:fontFamily="@font/arial"
+            android:text="2-2-24 to 2-9-24"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+
+        <TextView
+            android:id="@+id/c3"
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/d2"
+            android:layout_alignLeft="@id/name"
+            android:fontFamily="@font/ariblo"
+            android:text="Company Name"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+
+        <TextView
+            android:id="@+id/d3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/c3"
+            android:layout_alignLeft="@id/c3"
+            android:fontFamily="@font/arial"
+            android:text="2-2-24 to 2-9-24"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+        <TextView
+            android:id="@+id/sl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/d3"
+            android:layout_alignLeft="@id/c3"
+            android:fontFamily="@font/ariblo"
+            android:text="SKILLS:"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+        <View
+            android:id="@+id/sep4"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_below="@id/sl"
+            android:background="@color/info"
+            android:layout_alignLeft="@id/sl"
+            android:layout_alignRight="@id/sl"
+            />
+        <TextView
+            android:id="@+id/sv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/sep4"
+            android:fontFamily="@font/arial"
+            android:text="Good Tester and debuger etc etc etc"
+            android:layout_alignStart="@id/sep4"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:gravity="start"
+            android:textSize="@dimen/_10ssp" />
+        <TextView
+            android:id="@+id/el"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/sv"
+            android:layout_alignLeft="@id/sv"
+            android:fontFamily="@font/ariblo"
+            android:text="@string/edu"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+        <View
+            android:id="@+id/sep5"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_below="@id/el"
+            android:background="@color/info"
+            android:layout_alignLeft="@id/el"
+            android:layout_alignRight="@id/el"
+            />
+        <TextView
+            android:id="@+id/ev"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/sep5"
+            android:fontFamily="@font/arial"
+            android:text="Diploma in cs ai etc etc"
+            android:layout_alignStart="@id/sl"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:gravity="start"
+            android:textSize="@dimen/_10ssp" />
+        <TextView
+            android:id="@+id/cl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/ev"
+            android:layout_alignLeft="@id/ev"
+            android:fontFamily="@font/ariblo"
+            android:text="@string/certi"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+        <View
+            android:id="@+id/sep6"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_below="@id/cl"
+            android:background="@color/info"
+            android:layout_alignLeft="@id/cl"
+            android:layout_alignRight="@id/cl"
+            />
+        <TextView
+            android:id="@+id/cv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/cl"
+            android:fontFamily="@font/arial"
+            android:text="MSBTE QUIZ COMPETITION  "
+            android:layout_alignStart="@id/sep6"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:gravity="start"
+            android:textSize="@dimen/_10ssp" />
+        <TextView
+            android:id="@+id/reco_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/cv"
+            android:layout_alignLeft="@id/cv"
+            android:fontFamily="@font/ariblo"
+            android:text="@string/arvw"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:textAlignment="textStart"
+            android:textSize="@dimen/_10ssp" />
+        <View
+            android:id="@+id/sep7"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_below="@id/reco_label"
+            android:background="@color/info"
+            android:layout_alignLeft="@id/reco_label"
+            android:layout_alignRight="@id/reco_label"
+            />
+        <TextView
+            android:id="@+id/reco_value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/sep7"
+            android:fontFamily="@font/arial"
+            android:text="Nothing won  "
+            android:layout_alignStart="@id/reco_label"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:gravity="start"
+            android:textSize="@dimen/_10ssp" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/download"
+            android:layout_width="@dimen/_50sdp"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_margin="@dimen/_10sdp"
+            android:background="@color/colorPrimary"
+            android:src="@drawable/download_resume"
+            android:layout_below="@id/reco_value"
+            android:layout_alignParentEnd="true"
+            android:onClick="download" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/share"
+            android:layout_width="@dimen/_50sdp"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_margin="@dimen/_10sdp"
+            android:background="@color/colorPrimary"
+            android:src="@drawable/share_resume"
+            android:layout_below="@id/reco_value"
+            android:layout_toLeftOf="@id/download"
+            android:onClick="share" />
+    </RelativeLayout>
+</LinearLayout>

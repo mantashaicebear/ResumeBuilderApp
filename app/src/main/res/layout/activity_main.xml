@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/_10sdp">
+
+        <TextView
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:text="Already have an Account?"
+            android:textSize="@dimen/_30sdp"
+            android:fontFamily="@font/sansitaregular"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:padding="@dimen/_10sdp"
+            android:layout_gravity="center_vertical"/>
+
+        <ImageView
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="@dimen/_150sdp"
+            android:src="@drawable/piclogin"/>
+
+    </LinearLayout>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="30dp"
+        android:hint="Username"
+        android:textColorHint="@color/colorPrimaryDark"
+        android:textColor="@color/colorPrimaryDark"
+        android:fontFamily="@font/sansitaregular"
+        android:textSize="30dp"
+        android:drawableStart="@drawable/baseline_perm_identity_24"
+        android:drawablePadding="10dp"
+        android:id="@+id/lusername"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="30dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:textColorHint="@color/colorPrimaryDark"
+        android:textColor="@color/colorPrimaryDark"
+        android:fontFamily="@font/sansitaregular"
+        android:textSize="30dp"
+        android:drawableStart="@drawable/baseline_password_24"
+        android:drawablePadding="10dp"
+        android:id="@+id/lpassword"/>
+
+    <CheckBox
+        android:id="@+id/lcb"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30dp"
+        android:fontFamily="@font/sansitaregular"
+        android:text="Show password"
+        android:textColor="@color/colorPrimaryDark"
+        android:textSize="20dp"
+        android:layout_gravity="right"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:id="@+id/btn1"
+        android:background="@drawable/view_bg"
+        android:layout_marginHorizontal="@dimen/_50sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:fontFamily="@font/sansitaregular"
+        android:textSize="@dimen/_20ssp"
+        android:textColor="@color/white"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="New user? Register Now"
+        android:textSize="@dimen/_18ssp"
+        android:fontFamily="@font/sansitaregular"
+        android:gravity="center"
+        android:id="@+id/signintxt"
+        android:textColor="@color/colorPrimaryDark"
+        android:layout_margin="@dimen/_5sdp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:text="------------------   use other method   -----------------"
+        android:textSize="18dp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+
+        <ImageView
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="@dimen/_60sdp"
+            android:src="@drawable/alllogo"
+            android:layout_gravity="center"/>
+
+</LinearLayout>

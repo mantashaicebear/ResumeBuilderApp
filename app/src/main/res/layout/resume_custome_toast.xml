@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/toast_layout_root"
+    android:padding="@dimen/_5sdp"
+    android:background="@drawable/resume_custome_toast_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_width="@dimen/_30sdp"
+        android:layout_height="@dimen/_30sdp"
+        android:src="@drawable/custome_toast_alert_img"
+        android:layout_marginStart="@dimen/_30sdp" />
+<TextView
+    android:id="@+id/toastTextView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="@dimen/_10ssp"
+    android:textAlignment="center"
+    android:textColor="@color/colorPrimary"
+    android:fontFamily="@font/sansitaitalic"
+    android:text="RESUME APP"
+    android:layout_gravity="center"
+    android:layout_marginRight="@dimen/_10sdp"
+    />
+</LinearLayout>

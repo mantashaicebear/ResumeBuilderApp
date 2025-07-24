@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#24AB9C</color>
+    <color name="colorPrimaryDark">#24AB9C</color>
+    <color name="colorAccent">#24AB9C</color>
+    <color name="colorText">#0C9095</color>
+    <color name="windowBackground">#E0F7FA</color> color.xml
+    <color name="color_hint_text">#7A24AB9C</color>
+    <color name="navy_blue">#00004d</color>
+    <color name="gray">#808080</color>
+    <color name="burg">#800020</color>
+    <color name="info">#AC94F4</color>
+</resources>

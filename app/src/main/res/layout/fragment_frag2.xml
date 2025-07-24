@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".frag2">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="15dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="SECTIONS"
+            android:layout_gravity="center"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="1. Contact Information: Your name, address, phone number, and email address."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="2. Resume Objective or Summary: A brief statement that summarizes your career goals and highlights your key skills and qualifications relevant to the job you're applying for."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="3. Skills Summary: This section lists your relevant skills and abilities, grouped into categories such as technical skills, soft skills, and specialized knowledge. You should include specific examples or achievements that demonstrate each skill."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="4. Professional Experience: Instead of listing your work experience in chronological order, you'll include a condensed section that highlights your most relevant accomplishments and experiences. Focus on specific achievements, projects, or responsibilities that demonstrate your skills and qualifications for the job."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="5. Education: Details about your educational background, including degrees earned, institutions attended, and any relevant certifications or honors."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="6. Optional Sections: Depending on your background and the job you're applying for, you may include additional sections such as professional memberships, volunteer work, publications, or language proficiency."/>
+
+    </LinearLayout>
+
+</ScrollView>

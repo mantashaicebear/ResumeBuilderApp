@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".infographic">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_margin="15dp">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="400dp"
+            android:src="@drawable/infographic"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Let's learn"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:textSize="30dp"
+            android:padding="10dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="An infographic resume is a creative and visually appealing representation of a person's professional background, skills, and achievements. Unlike traditional resumes, which are typically text-based and follow a standard format, infographic resumes use graphics, icons, charts, and other visual elements to convey information in a more engaging and memorable way."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="While infographic resumes can be a creative and effective way to present your professional information, it's essential to strike the right balance between creativity and professionalism. The design should enhance the readability and clarity of the information rather than overshadowing it. Additionally, it's important to ensure that the content remains accurate, relevant, and easy to understand, even in a visually rich format."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sections"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:textSize="30dp"
+            android:padding="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="1. Visual Design: Infographic resumes prioritize visual design, using color, layout, and typography to create an aesthetically pleasing and easy-to-read document. They often feature unique and eye-catching designs that help them stand out from traditional resumes."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="2. Sections and Content: Like traditional resumes, infographic resumes typically include sections such as contact information, summary or objective, work experience, education, skills, and awards or achievements. However, the information in each section is presented visually, using icons, graphics, and charts to represent key data points."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="3. Creative Elements: Infographic resumes may incorporate creative elements such as timelines, flowcharts, icons, illustrations, or graphics that visually represent the individual's skills, experiences, or career progression."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginVertical="10dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="4. Digital Format: While infographic resumes can be printed out like traditional resumes, they are often designed for digital viewing, as they may include interactive elements or animations that are best experienced on a screen. They can be shared as PDFs or viewed online via personal websites or professional networking platforms."/>
+
+    </LinearLayout>
+</ScrollView>

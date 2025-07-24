@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".frag1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="400dp"
+            android:layout_margin="15dp"
+            android:src="@drawable/functional"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_margin="15dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="A functional resume is a type of resume format that focuses on highlighting your skills and abilities rather than your chronological work history. Unlike a chronological resume, which lists your work experience in reverse chronological order, a functional resume emphasizes your qualifications and achievements related to the job you're applying for. This format is particularly useful if you have gaps in your work history, are changing careers, or have a diverse range of experiences that may not fit neatly into a chronological timeline."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_margin="15dp"
+            android:fontFamily="@font/sansitaregular"
+            android:textColor="@color/colorPrimaryDark"
+            android:text="The functional resume format allows you to tailor your resume more closely to the specific job you're applying for by emphasizing your relevant skills and experiences. It's particularly effective if you're trying to highlight transferable skills from one industry or role to another, or if you want to draw attention away from gaps in your work history. However, some employers may prefer the chronological format, so it's essential to consider the expectations of your target audience when choosing which format to use."/>
+    </LinearLayout>
+
+</ScrollView>
